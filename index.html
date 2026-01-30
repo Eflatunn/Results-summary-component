@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    @font-face {
+      font-family: "font";
+      src: url(/assets/fonts/HankenGrotesk-VariableFont_wght.ttf);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "font";
+    }
+
+    body {
+      height: 100vh;
+      width: 100vw;
+      background-color: #a1b2d7;
+      overflow: hidden;
+    }
+
+    #anadiv {
+      border-radius: 25px;
+      background-color: #ffffff;
+      display: flex;
+      height: 60%;
+      width: 50%;
+      margin: 0 auto;
+      margin-top: 180px;
+    }
+
+    #icdiv {
+      background-image: linear-gradient(to top, #322dea, #6844fe);
+      height: 100%;
+      width: 45%;
+      display: flex;
+      flex-direction: column;
+      border-radius: 25px;
+      color: white;
+    }
+    #icdiv > p:nth-child(1) {
+      margin: 0 auto;
+      margin-top: 65px;
+      margin-bottom: 1px;
+      color: #ccc2ff;
+      font-weight: bold;
+      font-size: 20px;
+    }
+    #icdiv div:nth-child(2) {
+      border-radius: 50%;
+      background-image: linear-gradient(to top, #4734ee, #4b23cb);
+      width: 45%;
+      aspect-ratio: 1 / 1;
+      margin: 0 auto;
+      margin-top: 40px;
+    }
+    #icdiv div p:nth-child(1) {
+      font-size: 80px;
+      margin-top: 30px;
+      margin-left: 41px;
+      font-weight: bold; 
+    }
+    #icdiv div p:nth-child(2) {
+      color: #6656ec;
+      font-size: 18px;
+      font-weight: bold;
+      margin-left: 55px;
+      margin-bottom: 20px;
+    }
+
+    #icdiv > p:nth-child(3) {
+      margin: 0 auto;
+      font-size: 30px;
+      font-weight: bold;
+      margin-top: 45px;
+    }
+    #icdiv > p:nth-child(4) {
+      color: #7474ea;
+      margin: 0 auto;
+      margin-top: 10px;
+      font-size: 18px;
+      text-align: center;
+    }
+
+    #icdiv2 {
+      background-color: white;
+      width: 55%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      border-radius: 20px;
+    }
+    #icdiv2 > p:nth-child(1) {
+      font-size: 20px;
+      font-weight: bold;
+      margin-top: 65px;
+      margin-left: 40px;
+    }
+    #icdiv2 div > p:nth-child(2) {
+      display: inline-block;
+      padding-top: 15px;
+      padding-bottom: 15px;
+      vertical-align: baseline;
+      margin-left: 20px;
+    }
+    #icdiv2 > div {
+      margin-bottom: 15px;
+      margin: 0 auto;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      position: relative;
+    }
+    #icdiv2 > div:nth-child(2) {
+      background-color: #fff6f7;
+      width: 80%;
+      color: #ec5264;
+      margin-top: 15px;
+    }
+
+    #icdiv2 > div:nth-child(3) {
+      background-color: #fffaf4;
+      width: 80%;
+      color: #efc87f;
+    }
+
+    #icdiv2 > div:nth-child(4) {
+      background-color: #f2fdf9;
+      width: 80%;
+      color: #5ddfc3;
+    }
+    #icdiv2 > div:nth-child(5) {
+      background-color: #f4f4fe;
+      width: 80%;
+      color: #666ede;
+    }
+    #icdiv2 > div > img {
+      position: absolute;
+      margin-top: 15px;
+    }
+    #icdiv2 > div p:nth-child(3) {
+      position: absolute;
+      right: 20px;
+      top: 50%;              
+      transform: translateY(-50%);
+      color: black;
+      font-weight: bold;
+    }
+    #icdiv2 > div:nth-child(6){
+      width: 80%;
+      background-color: #303b59;
+      color: white;
+      padding: 20px 40px;
+      border-radius: 40px;
+      margin-top: 45px;
+      text-align: center;
+      
+    }
+    #icdiv2 > div:nth-child(6):hover{
+      background-image: linear-gradient(to top, #372eec, #6648ec);
+    }
+    #icdiv2 span {
+      color: #d4d4d5;
+    }
+  </style>
+</head>
+<body>
+  <div id="anadiv">
+    <div id="icdiv">
+      <p>Your Result</p>
+      <div>
+        <p>76</p>
+        <p>of 100</p>
+      </div>
+      <p>Great</p>
+      <p>You scored higher than 65% of <br> the people who have taken <br>these tests.</p>
+    </div>
+
+    <div id="icdiv2">
+      <p>Summary</p>
+      <div>&nbsp;&nbsp;<img src="/assets/images/icon-reaction.svg" alt=""><p>&nbsp;&nbsp;Reaction</p><p>80<span>/100</p></span></div>
+      <div>&nbsp;&nbsp;<img src="/assets/images/icon-memory.svg" alt=""><p>&nbsp;&nbsp;Memory</p><p>92<span>/100</p></span></div>
+      <div>&nbsp;&nbsp;<img src="/assets/images/icon-verbal.svg" alt=""><p>&nbsp;&nbsp;Verbal</p><p>61<span>/100</p></span></div>
+      <div>&nbsp;&nbsp;<img src="/assets/images/icon-visual.svg" alt=""><p>&nbsp;&nbsp;Visual</p><p>73<span>/100</p></span></div>
+      <div><p>Continue</p></div>
+    </div>
+  </div>
+</body>
+</html>
